@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin Pengumuman | MPK-OSIS 2026</title><link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header><div><strong>ADMIN PENGUMUMAN</strong><span>MPK — OSIS · SMA Negeri 10 Depok 2026</span></div><a href="index.html">← Kembali ke Website</a></header>
+<main>
+<section class="admin-card">
+<h1>Kelola Data Peserta</h1>
+<p class="muted">Halaman ini membuat database JSON yang siap diunggah ke GitHub. Untuk keamanan, tanggal lahir tidak disimpan dalam database publik.</p>
+<div class="grid">
+<div><label>Nama Lengkap</label><input id="name" placeholder="Nama peserta"></div>
+<div><label>Tanggal Lahir</label><input id="birth" type="date"></div>
+<div><label>Pilihan</label><select id="division"><option value="OSIS">OSIS</option><option value="MPK">MPK</option></select></div>
+<div><label>Status</label><select id="status"><option value="blue">Biru — Lolos</option><option value="yellow">Kuning — Lolos Bersyarat</option><option value="red">Merah — Tidak Lolos</option></select></div>
+<div><label>Judul Hasil</label><input id="title" placeholder="SELAMAT, ANDA LOLOS!"></div>
+</div>
+<label>Keterangan</label><textarea id="description" rows="3" placeholder="Keterangan yang akan tampil kepada peserta."></textarea>
+<div class="actions"><button id="add">Tambah Peserta</button><button id="download" class="secondary">Download data.json</button><button id="clear" class="danger">Kosongkan Data</button></div>
+<p id="notice"></p>
+</section>
+<section class="admin-card"><div class="table-head"><h2>Daftar Data</h2><span id="count">0 peserta</span></div><div class="table-wrap"><table><thead><tr><th>Nama</th><th>Pilihan</th><th>Status</th><th>Judul</th><th>Aksi</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="warning"><strong>Catatan keamanan</strong><p>Karena GitHub Pages adalah hosting statis, halaman admin ini tidak aman untuk dipakai sebagai panel admin publik. Gunakan di komputer panitia untuk membuat data.json, lalu upload data.json ke repository. Jangan memasukkan password admin ke JavaScript.</p></section>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>

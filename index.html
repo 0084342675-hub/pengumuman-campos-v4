@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pengumuman Hasil Open Recruitment MPK-OSIS SMA Negeri 10 Depok 2026">
+  <title>Pengumuman MPK-OSIS 2026 | SMAN 10 Depok</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <div class="brand-photos">
+        <img src="assets/sekolah.jpg" alt="Foto SMA Negeri 10 Depok" onerror="this.style.display='none'">
+        <img src="assets/mpos.jpg" alt="Foto MPK OSIS" onerror="this.style.display='none'">
+      </div>
+      <div><strong>SMA NEGERI 10 DEPOK</strong><span>MPK — OSIS</span></div>
+    </a>
+    <nav>
+      <a class="active" href="index.html">Beranda</a>
+      <a href="#cek">Cek Hasil</a>
+      <a href="#ketentuan">Ketentuan</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">PENGUMUMAN RESMI · 2026</p>
+      <h1>Hasil Open Recruitment<br><span>MPK — OSIS</span></h1>
+      <p class="hero-school">SMA Negeri 10 Depok</p>
+      <p class="hero-copy">Silakan cek hasil seleksi dengan menggunakan nama lengkap dan tanggal lahir yang digunakan saat pendaftaran.</p>
+      <a href="#cek" class="primary-btn">Cek Hasil Seleksi <span>↓</span></a>
+    </div>
+  </section>
+
+  <section id="cek" class="section check-section">
+    <div class="section-heading">
+      <p class="eyebrow">01 · PENGECEKAN</p>
+      <h2>Cek Hasil Seleksi</h2>
+      <p>Masukkan data dengan benar untuk melihat hasil seleksi Anda.</p>
+    </div>
+
+    <div class="check-layout">
+      <div class="notice">
+        <div class="notice-number">i</div>
+        <div>
+          <strong>Periksa data sebelum melanjutkan</strong>
+          <p>Nama dan tanggal lahir harus sesuai dengan data yang digunakan ketika melakukan pendaftaran.</p>
+        </div>
+      </div>
+
+      <form id="checkForm" class="form-card" autocomplete="off">
+        <label for="fullName">Nama Lengkap</label>
+        <input id="fullName" type="text" placeholder="Contoh: Ahmad Fadillah" maxlength="100" required>
+
+        <label>Tanggal Lahir</label>
+        <div class="birth-grid">
+          <select id="day" required><option value="">Tanggal</option></select>
+          <select id="month" required><option value="">Bulan</option></select>
+          <select id="year" required><option value="">Tahun</option></select>
+        </div>
+
+        <button id="checkButton" class="primary-btn wide" type="submit">Lihat Hasil</button>
+        <p id="message" class="form-message hidden"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="result" class="section result-section hidden">
+    <div class="section-heading">
+      <p class="eyebrow">HASIL PENGECEKAN</p>
+      <h2 id="resultTitle"></h2>
+    </div>
+    <div id="resultBox" class="result-box">
+      <div id="resultIcon" class="result-icon"></div>
+      <div>
+        <p id="resultStatus" class="result-status"></p>
+        <h3 id="resultName"></h3>
+        <p class="result-division" id="resultDivision"></p>
+        <p id="resultDescription"></p>
+      </div>
+    </div>
+    <button id="resetButton" class="secondary-btn">Cek Data Lain</button>
+  </section>
+
+  <section class="section mpos-section">
+    <div class="mpos-photo"><img src="assets/mpos.jpg" alt="MPK OSIS SMA Negeri 10 Depok" onerror="this.style.display='none'"></div>
+    <div class="mpos-copy">
+      <p class="eyebrow">MPK — OSIS SMA NEGERI 10 DEPOK</p>
+      <h2>Selamat kepada seluruh peserta.</h2>
+      <p>Terima kasih telah mengikuti seluruh rangkaian Open Recruitment MPK — OSIS 2026. Hasil seleksi dapat diperiksa melalui halaman ini.</p>
+    </div>
+  </section>
+
+  <section id="ketentuan" class="section simple-section">
+    <div class="section-heading">
+      <p class="eyebrow">02 · INFORMASI</p>
+      <h2>Ketentuan Pengecekan</h2>
+    </div>
+    <div class="info-grid">
+      <div><span>01</span><h3>Gunakan data pendaftaran</h3><p>Masukkan nama lengkap dan tanggal lahir sesuai data ketika mendaftar.</p></div>
+      <div><span>02</span><h3>Periksa dengan teliti</h3><p>Kesalahan penulisan nama atau tanggal lahir dapat membuat data tidak ditemukan.</p></div>
+      <div><span>03</span><h3>Ikuti informasi berikutnya</h3><p>Peserta yang lolos maupun lolos bersyarat wajib mengikuti informasi dari panitia.</p></div>
+    </div>
+  </section>
+
+  <section id="faq" class="section simple-section faq">
+    <div class="section-heading">
+      <p class="eyebrow">03 · PERTANYAAN</p>
+      <h2>FAQ</h2>
+    </div>
+    <details><summary>Data saya tidak ditemukan, apa yang harus dilakukan?</summary><p>Pastikan nama dan tanggal lahir sama dengan data saat pendaftaran. Jika tetap tidak ditemukan, hubungi panitia MPK-OSIS.</p></details>
+    <details><summary>Apa arti “lolos bersyarat”?</summary><p>Lolos bersyarat berarti peserta memenuhi hasil seleksi dengan ketentuan tertentu. Informasi dan persyaratan lanjutan akan disampaikan oleh panitia.</p></details>
+    <details><summary>Di mana informasi tahapan selanjutnya?</summary><p>Informasi lanjutan dapat disampaikan melalui kanal resmi MPK-OSIS SMA Negeri 10 Depok.</p></details>
+  </section>
+  <section class="section gallery-section">
+    <div class="section-heading">
+      <p class="eyebrow">04 · DOKUMENTASI</p>
+      <h2>Galeri MPK — OSIS SMA Negeri 10 Depok</h2>
+      <p>Dokumentasi kegiatan dan kebersamaan MPK — OSIS SMA Negeri 10 Depok.</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="assets/galeri-1.jpg" alt="Galeri MPK OSIS 1" onerror="this.style.display='none'">
+      <img src="assets/galeri-2.jpg" alt="Galeri MPK OSIS 2" onerror="this.style.display='none'">
+      <img src="assets/galeri-3.jpg" alt="Galeri MPK OSIS 3" onerror="this.style.display='none'">
+      <img src="assets/galeri-4.jpg" alt="Galeri MPK OSIS 4" onerror="this.style.display='none'">
+      <img src="assets/galeri-5.jpg" alt="Galeri MPK OSIS 5" onerror="this.style.display='none'">
+      <img src="assets/galeri-6.jpg" alt="Galeri MPK OSIS 6" onerror="this.style.display='none'">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong>SMA NEGERI 10 DEPOK</strong>
+  <span>Pengumuman Open Recruitment MPK — OSIS 2026</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
